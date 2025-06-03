@@ -1,17 +1,17 @@
 In June 2025, the GEA Dev Team will embark upon an intrepid review, revamp and upgrade of each and every page on our php site.  In so doing we will apply to design and coding improvements that have come from our database work over since our Knack transitio as well from our development of GoBrik and the Buwana platform.  
 
-**Intention:
+### Intention:
 
 Improve the speed, carbon-impact, human-friendliness and earth-friendlyness of ecobricks.org but upgrading our code.
 
-**Goals
+###Goals
 
 * Delete the content pages in all our language directories and instead rely on the deployment of master pages from our en/ directory and fully make use of our switchLanguage javascript function.
 * Review our core header/content/footer template to bring it up to date with the latest improvements found on the Buwana site.
 * Restore the Search functionality on Ecobricks.org so that users can search our:
-* * Glossary
-* * Brikchain
-* * Site
+*   Glossary
+*   Brikchain
+*   Site
 * Adding Chinese, Arabic and German to our language deployment
 * Adding Earthen signup 
 * Adding Buwana login platforms
@@ -19,7 +19,7 @@ Improve the speed, carbon-impact, human-friendliness and earth-friendlyness of e
 
 
 
-**Process
+###Process
 
 To begin with, we will cease all development on the main ecobricks.org site.  Then we will switch over to developing fully on beta.ecobricks.org.  Possibly we work on the beta branch of the ecobricks.org site.  Or a full fork of the site?
 * We'll start by deleting the es/ id/ fr/ directory content
@@ -33,10 +33,10 @@ To begin with, we will cease all development on the main ecobricks.org site.  Th
 * Checking the translation extent of each page.  
 * Where required and deploy translations
 
-* Old Wordpress
+###Old Wordpress
 
 What to do!  Our legacy content.  We should probably login and upgrade wordpress to the latest version and review any old pages that need updating.  OR... we ditch it once and for all.  To be discussed.
 
-* Re-Deploy to Main
+###Re-Deploy to Main
 
 Once we've got through all this and thoroughly beta tested the new site, we redeploy  on the main ecobricks.org site
