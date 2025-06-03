@@ -16,6 +16,11 @@ Improve the speed, carbon-impact, human-friendliness and earth-friendlyness of e
 * Adding Earthen signup 
 * Adding Buwana login platforms
 * New module on the landing page for live trainings
+* Review url name:  clean up and upgrade .htaccess page
+
+### Security
+
+We should ensure that our legacy php process pages are deleted as they we're not very secure.  We should also discuss our ENV environment variable and API key strategy.  
 
 
 
